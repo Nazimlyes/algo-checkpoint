@@ -1,0 +1,22 @@
+BEGIN
+    sentence := Read()
+    length := 0
+    words := 1
+    vowels := 0
+
+    FOR i FROM 0 TO LENGTH(sentence)-1 DO
+        length := length + 1
+
+        IF sentence[i] = ' ' THEN
+            words := words + 1
+        END_IF
+
+        IF sentence[i] IN ('a','e','i','o','u','A','E','I','O','U') THEN
+            vowels := vowels + 1
+        END_IF
+    END_FOR
+
+    Write(length)
+    Write(words)
+    Write(vowels)
+END
